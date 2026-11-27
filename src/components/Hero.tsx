@@ -46,6 +46,7 @@ const TypingRoles = () => {
 
 const captions = [
   { text: "AI Engineer", certified: false },
+  { text: "Claude Certified Architect", certified: true },
   { text: "AWS Certified AI Practitioner", certified: true },
   { text: "Microsoft Applied Skills ×2", certified: true },
 ];

@@ -13,7 +13,12 @@ const Credentials = () => {
     >
       <div className="group/list grid gap-4 sm:grid-cols-2">
         {certifications.map((cert, i) => (
-          <Reveal key={cert.url} delay={(i % 2) * 0.06}>
+          <Reveal
+            key={cert.url}
+            delay={(i % 2) * 0.06}
+            // An odd last card spans both columns so the grid has no empty slot.
+            className={i === certifications.length - 1 && i % 2 === 0 ? "sm:col-span-2" : undefined}
+          >
             <a
               href={cert.url}
               target="_blank"

@@ -13,17 +13,17 @@ export const profile = {
     devto: "https://dev.to/kareemblessed",
   },
   summary:
-    "AI Engineer specialising in production automation: end-to-end workflows that put OpenAI and LLM capabilities, CRM systems and enrichment APIs to work inside real business processes. AWS Certified AI Practitioner and Microsoft Applied Skills certified in Azure AI, with a track record of turning manual, repetitive operations into scalable pipelines.",
+    "AI Engineer specialising in production automation: end-to-end workflows that put OpenAI and LLM capabilities, CRM systems and enrichment APIs to work inside real business processes. AWS Certified AI Practitioner, Microsoft Applied Skills certified in Azure AI and a Claude Certified Architect (Foundations), with a track record of turning manual, repetitive operations into scalable pipelines.",
 };
 
 export const stats = [
   { value: "4+", label: "Years shipping AI, IoT & automation systems" },
   { value: "~70%", label: "Less manual CV review with LLM screening pipelines" },
   { value: "300", label: "Candidates a month processed by AI workflows" },
-  { value: "6", label: "Industry certifications from AWS, Microsoft & more" },
+  { value: "7", label: "Industry certifications from AWS, Microsoft & more" },
 ];
 
-export const certifiers = ["Amazon Web Services", "Microsoft", "HubSpot Academy", "Great Learning"];
+export const certifiers = ["Anthropic", "Amazon Web Services", "Microsoft", "HubSpot Academy", "Great Learning"];
 
 export const focusAreas = [
   {
@@ -130,6 +130,50 @@ export type FeaturedProject = {
 
 export const featuredProjects: FeaturedProject[] = [
   {
+    kind: "Personal project · Multi-agent system",
+    title: "LengoAI",
+    summary:
+      "A multi-agent system built on GitLab Duo Agent Platform that turns user feedback into measurable goals, ships code changes behind feature flags, and proves whether each change improved outcomes.",
+    outcomes: [
+      "8 orchestrated AI agents that ship changes behind feature flags and verify impact with sequential A/B testing (mSPRT)",
+      "In a live run, caught a change that slowed performance and rolled it back in 620 ms with no human involved, then redesigned the fix, which cut failed payments by 25.9% with statistical significance",
+      "Release gates for tests, security and policy, with progressive rollout from 1% to 100% of users",
+      "MCP server, JSON Schema-validated agent outputs, agent evaluations and prompt-injection defenses",
+      "RAG memory on Vertex AI embeddings and pgvector with hybrid search, re-ranking and PII redaction",
+      "Deployed on Cloud Run and Cloud SQL using Terraform and GitLab CI/CD, with 94% test coverage under strict mypy checks",
+    ],
+    spec: [
+      { label: "agents", value: "8" },
+      { label: "platform", value: "GitLab Duo Agent Platform" },
+      { label: "rollback", value: "620 ms" },
+      { label: "failed payments", value: "−25.9%" },
+      { label: "testing", value: "sequential A/B (mSPRT)" },
+    ],
+    stack: ["GitLab Duo", "Multi-agent", "MCP", "RAG", "pgvector", "Terraform"],
+    github: "https://gitlab.com/gitlab-ai-hackathon/transcend-october-2026/43513676/showcase",
+    live: "https://youtu.be/frXZfQdj9Kk",
+  },
+  {
+    kind: "Personal project · Automation",
+    title: "RevenueLoop",
+    summary: "Ad-to-revenue automation for Close CRM that links Meta ads to closed revenue.",
+    outcomes: [
+      "5 connected n8n workflows linking Meta ads to closed revenue in Close CRM",
+      "Leads scored with rules and Gemini AI, with Tier 1 leads triggering an instant Slack alert to closers",
+      "3 automatic retries, event logging, error alerts and a daily ROAS report",
+      "Tracks 100% of leads from ad click to won deal, removing manual CRM entry entirely",
+      "Reduced manual sales operations workload by an estimated 35%",
+    ],
+    spec: [
+      { label: "workflows", value: "5" },
+      { label: "crm", value: "Close" },
+      { label: "ai", value: "Gemini" },
+      { label: "lead tracking", value: "100%" },
+    ],
+    stack: ["n8n", "Close CRM", "Gemini API", "Slack", "Meta Ads"],
+    live: "https://www.loom.com/share/61593dc02999410294e2e2a672ef2000",
+  },
+  {
     kind: "Personal project · RAG platform",
     title: "ForgeAI",
     summary:
@@ -216,6 +260,12 @@ export const otherProjects = [
 ];
 
 export const certifications = [
+  {
+    title: "Claude Certified Architect: Foundations",
+    code: "Certification",
+    issuer: "Anthropic",
+    url: "https://www.credly.com/badges/d7ec60dc-e642-4e2f-9d38-2bedd14a6b0e/public_url",
+  },
   {
     title: "AWS Certified AI Practitioner",
     code: "AIF-C01",
