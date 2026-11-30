@@ -322,7 +322,6 @@ export const education = {
   degree: "BSc. Electrical & Electronic Engineering",
   specialisation: "AI & Automation specialisation",
   school: "Dedan Kimathi University of Technology",
-  period: "Graduated Jul 2025",
   points: [
     "Specialised in AI-driven electrical systems and automation",
     "Coursework in Neural Networks, Computer Vision and Natural Language Processing",

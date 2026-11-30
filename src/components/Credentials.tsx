@@ -51,7 +51,7 @@ const Credentials = () => {
               <GraduationCap className="h-5 w-5" />
             </div>
             <div className="min-w-0 flex-1">
-              <p className="eyebrow">Education · {education.period}</p>
+              <p className="eyebrow">Education</p>
               <h3 className="mt-2 font-display text-xl font-semibold">{education.degree}</h3>
               <p className="mt-1 text-muted-foreground">
                 {education.specialisation} · <span className="text-foreground/85">{education.school}</span>
